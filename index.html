@@ -1,0 +1,87 @@
+---
+layout: default
+---
+{%- assign profile = site.data.profile -%}
+{%- assign photo = site.static_files | where: "path", profile.photo | first -%}
+{%- assign cv_file = site.static_files | where: "path", profile.cv | first -%}
+{%- assign pubs = site.data.publications | where_exp: "p", "p.status != 'under-review'" -%}
+{%- assign under_review = site.data.publications | where: "status", "under-review" -%}
+
+<section class="hero" aria-labelledby="name">
+  {%- if photo %}
+  <img class="avatar" src="{{ photo.path | relative_url }}" alt="{{ profile.photo_alt | escape }}" width="112" height="112" fetchpriority="high">
+  {%- else %}
+  <div class="avatar avatar--fallback" aria-hidden="true">{{ profile.initials }}</div>
+  {%- endif %}
+  <div class="hero-text">
+    <h1 id="name">{{ profile.name }}</h1>
+    <p class="tagline">{{ profile.tagline }}</p>
+    <p class="affil">{{ profile.affiliation }}</p>
+    <ul class="links" aria-label="Contact and profiles">
+      {%- for l in profile.links %}
+        {%- if l.url != "" %}
+      <li><a href="{{ l.url }}"{% unless l.icon == "mail" %} rel="me noopener"{% endunless %}>{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a></li>
+        {%- elsif site.show_todos %}
+      <li><span class="todo">TODO {{ l.label }} URL</span></li>
+        {%- endif %}
+      {%- endfor %}
+      {%- if cv_file %}
+      <li><a href="{{ cv_file.path | relative_url }}">{% include icon.html name="cv" %}<span>CV</span></a></li>
+      {%- elsif site.show_todos %}
+      <li><span class="todo">TODO CV PDF</span></li>
+      {%- endif %}
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="about" aria-labelledby="about-h">
+  <h2 id="about-h">About</h2>
+  <div class="about">
+    {%- for para in profile.about %}
+    <p>{{ para | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="block" id="news" aria-labelledby="news-h">
+  <h2 id="news-h">News</h2>
+  <ol class="news">
+    {%- for n in site.data.news limit: 5 %}
+    <li>
+      <span class="news-date">{{ n.date }}</span>
+      <span>{{ n.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if site.show_todos and n.todo %} <span class="todo">TODO {{ n.todo }}</span>{% endif %}</span>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="block" id="publications" aria-labelledby="pubs-h">
+  <h2 id="pubs-h">Publications</h2>
+  <ol class="pubs" reversed>
+    {%- for p in pubs %}
+    {% include pub.html pub=p %}
+    {%- endfor %}
+  </ol>
+  {%- if under_review.size > 0 %}
+  <h3 class="subhead">Under review</h3>
+  <ul class="pubs-small">
+    {%- for p in under_review %}
+    <li>{{ p.title }} <span class="venue">· {{ p.venue }}</span>{% if site.show_todos and p.todo %} <span class="todo">TODO {{ p.todo }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</section>
+
+<section class="block" id="writing" aria-labelledby="writing-h">
+  <h2 id="writing-h">Writing</h2>
+  {%- if site.posts.size > 0 %}
+  <ol class="posts">
+    {%- for post in site.posts limit: 3 %}
+    <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {%- endfor %}
+  </ol>
+  {%- if site.posts.size > 3 %}<p class="more"><a href="{{ '/writing/' | relative_url }}">All writing →</a></p>{% endif %}
+  {%- else %}
+  <p class="empty">No posts yet. Check back soon.</p>
+  {%- endif %}
+</section>

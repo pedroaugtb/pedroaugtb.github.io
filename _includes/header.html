@@ -1,0 +1,18 @@
+{%- assign home = '/' | relative_url -%}
+{%- assign cv_file = site.static_files | where: "path", site.data.profile.cv | first -%}
+<header class="site-header">
+  <a class="brand" href="{{ home }}">{{ site.data.profile.short_name }}</a>
+  <nav class="nav" aria-label="Main">
+    <a href="{{ home }}#about">About</a>
+    <a href="{{ home }}#news">News</a>
+    <a href="{{ home }}#publications">Publications</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+    {%- if cv_file %}
+    <a href="{{ cv_file.path | relative_url }}">CV</a>
+    {%- endif %}
+  </nav>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+    <span class="icon-moon">{% include icon.html name="moon" %}</span>
+    <span class="icon-sun">{% include icon.html name="sun" %}</span>
+  </button>
+</header>

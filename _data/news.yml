@@ -1,0 +1,26 @@
+# News, newest first. The home page shows the first five entries.
+#   date: shown as written, e.g. "Mar 2026"
+#   text: one line, Markdown allowed
+#   todo: optional note, shown as a TODO marker while show_todos is true
+#
+# TODO: the resume only gives years. Add months and check the order.
+
+- date: "2026"
+  text: "Admitted to the **Ph.D. in Computer Science at UFMG** (start 2027), ranked joint 2nd in the selection process."
+  todo: month
+
+- date: "2026"
+  text: "**POLAR** received an **Honorable Mention** at ICWSM 2026."
+  todo: month
+
+- date: "2026"
+  text: "*The Effects of Functional Emotions on LLM-Based Paper Review* accepted at **AIES 2026**."
+  todo: month
+
+- date: "2026"
+  text: "*Evo-Reasoner* accepted at **EvoApplications 2026**."
+  todo: month
+
+- date: "2025"
+  text: "Started as Teaching Assistant for Data Structures at DCC, UFMG."
+  todo: month

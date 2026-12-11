@@ -1,0 +1,35 @@
+name: Pedro Augusto Torres Bento
+short_name: Pedro Bento
+initials: PB
+author_name: "P. A. T. Bento"   # exact string that is bolded in author lists
+tagline: LLM evaluation, interpretability and AI safety
+affiliation: Undergraduate Researcher, SPEED Lab · DCC, UFMG
+location: Belo Horizonte, Brazil
+
+# Drop a square-ish JPG here; if the file is missing, the initials are shown instead.
+photo: /assets/img/profile.jpg
+photo_alt: Pedro Bento, silhouetted against a pink sunset over the sea
+
+# The CV link only appears once this file exists in the repo.
+cv: /assets/cv/Pedro_Bento_Resume.pdf
+
+# Hero links, in order. icon: mail | github | scholar | linkedin. Empty url = TODO.
+links:
+  - label: Email
+    icon: mail
+    url: "mailto:pedro.bento@dcc.ufmg.br"
+  - label: GitHub
+    icon: github
+    url: "https://github.com/pedroaugtb"
+  - label: Google Scholar
+    icon: scholar
+    url: ""   # TODO: paste your Google Scholar profile URL
+  - label: LinkedIn
+    icon: linkedin
+    url: "https://www.linkedin.com/in/pedroaugtb"
+
+# About: one paragraph per item (Markdown allowed).
+about:
+  - "I'm a B.Sc. student in Computer Science at the Federal University of Minas Gerais (UFMG) in Belo Horizonte, Brazil, where I work on LLM evaluation, interpretability and AI safety at the SPEED Lab."
+  - "I've been admitted to the UFMG Ph.D. in Computer Science, starting in 2027, ranked joint 2nd in the selection process."
+  - "My research is advised by Wagner Meira Jr. and Virgilio Almeida."

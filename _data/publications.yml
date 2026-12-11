@@ -1,0 +1,41 @@
+# Publications, in display order.
+#   title, venue          required
+#   authors               list; the entry equal to profile.author_name is bolded.
+#                         "TODO" is a placeholder for missing co-authors.
+#   status                published (default) | under-review  (under-review goes in the smaller list)
+#   award                 optional, shown as a highlighted badge
+#   links: paper/code/poster   each button only appears when its URL is non-empty
+#   todo                  optional note, shown as a TODO marker while show_todos is true
+
+- title: "POLAR: A Per-User Association Test in Embedding Space"
+  authors: ["P. A. T. Bento", "TODO"]
+  venue: ICWSM 2026
+  award: Honorable Mention
+  links:
+    paper: ""    # TODO
+    code: "https://github.com/pedroaugtb/POLAR"
+    poster: ""
+  todo: paper link
+
+- title: "The Effects of Functional Emotions on LLM-Based Paper Review"
+  authors: ["P. A. T. Bento", "TODO"]
+  venue: AIES 2026
+  links:
+    paper: ""    # TODO
+    code: "https://github.com/pedroaugtb/emotion-bias"
+    poster: ""
+  todo: paper link
+
+- title: "Evo-Reasoner: Evolutionary Optimization of Structured Reasoning in LLMs"
+  authors: ["TODO", "P. A. T. Bento", "TODO"]
+  venue: EvoApplications 2026
+  links:
+    paper: ""    # TODO
+    code: ""
+    poster: ""
+  todo: author order, paper link
+
+- title: "Functional emotions as a test of human-AI alignment"
+  status: under-review
+  venue: FAccT 2027
+  todo: authors

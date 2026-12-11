@@ -1,0 +1,24 @@
+---
+layout: default
+title: Writing
+description: Notes and essays by Pedro Augusto Torres Bento.
+---
+<section class="page-head">
+  <h1>Writing</h1>
+</section>
+{%- if site.posts.size > 0 %}
+<ol class="posts posts--full">
+  {%- for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <div>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {%- assign dek = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
+      {%- if dek != "" %}<p>{{ dek }}</p>{% endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+{%- else %}
+<p class="empty">No posts yet. Check back soon.</p>
+{%- endif %}

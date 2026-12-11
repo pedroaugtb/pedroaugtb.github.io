@@ -1,0 +1,30 @@
+# Site settings. Personal content lives in _data/ (profile, news, publications) and _posts/.
+title: Pedro Augusto Torres Bento
+description: Undergraduate researcher at UFMG (SPEED Lab) working on LLM evaluation, interpretability and AI safety.
+url: https://pedroaugtb.github.io
+baseurl: ""
+lang: en
+timezone: America/Sao_Paulo
+
+# Show the dashed "TODO" markers for missing facts.
+# Fill in the TODOs in _data/*.yml first, then set this to false.
+show_todos: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+permalink: /writing/:year/:title/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

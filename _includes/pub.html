@@ -1,0 +1,32 @@
+{%- assign p = include.pub -%}
+{%- if site.show_todos -%}{%- assign authors = p.authors -%}
+{%- else -%}{%- assign authors = p.authors | where_exp: "a", "a != 'TODO'" -%}{%- endif -%}
+{%- assign kinds = "paper,code,poster" | split: "," -%}
+<li class="pub">
+  <h3 class="pub-title">{% if p.links.paper and p.links.paper != "" %}<a href="{{ p.links.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  {%- if authors and authors.size > 0 %}
+  <p class="pub-authors">
+    {%- for a in authors -%}
+      {%- if a == "TODO" -%}<span class="todo">TODO co-authors</span>
+      {%- elsif a == site.data.profile.author_name -%}<strong>{{ a }}</strong>
+      {%- else -%}{{ a }}{%- endif -%}
+      {%- unless forloop.last %}, {% endunless -%}
+    {%- endfor -%}
+  </p>
+  {%- endif %}
+  <div class="pub-meta">
+    <span class="badge">{{ p.venue }}</span>
+    {%- if p.award %}
+    <span class="badge badge--award">{% include icon.html name="award" %}{{ p.award }}</span>
+    {%- endif %}
+    {%- for kind in kinds -%}
+      {%- assign href = p.links[kind] -%}
+      {%- if href and href != "" %}
+    <a class="btn" href="{{ href }}" aria-label="{{ kind | capitalize }}: {{ p.title | escape }}">{% include icon.html name=kind %}{{ kind | capitalize }}</a>
+      {%- endif -%}
+    {%- endfor %}
+    {%- if site.show_todos and p.todo %}
+    <span class="todo">TODO: {{ p.todo }}</span>
+    {%- endif %}
+  </div>
+</li>
