@@ -23,13 +23,13 @@ links:
     url: "https://github.com/pedroaugtb"
   - label: Google Scholar
     icon: scholar
-    url: ""   # TODO: paste your Google Scholar profile URL
+    url: "https://scholar.google.com/citations?user=HGq0uV0AAAAJ"
   - label: LinkedIn
     icon: linkedin
     url: "https://www.linkedin.com/in/pedroaugtb"
 
 # About: one paragraph per item (Markdown allowed).
 about:
-  - "I'm a B.Sc. student in Computer Science at the Federal University of Minas Gerais (UFMG) in Belo Horizonte, Brazil, where I work on LLM evaluation, interpretability and AI safety at the SPEED Lab."
+  - "I'm finishing my B.Sc. in Computer Science at the Federal University of Minas Gerais (UFMG) in Belo Horizonte, Brazil (expected December 2026), and have worked on LLM evaluation, interpretability and AI safety at the SPEED Lab since 2023."
   - "I've been admitted to the UFMG Ph.D. in Computer Science, starting in 2027, ranked joint 2nd in the selection process."
   - "My research is advised by Wagner Meira Jr. and Virgilio Almeida."

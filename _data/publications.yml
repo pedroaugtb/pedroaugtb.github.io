@@ -1,41 +1,167 @@
-# Publications, in display order.
-#   title, venue          required
+# Publications, newest year first. Published papers are grouped by `year` on the site,
+# in the order they appear here.
+#   title, venue, year    required
 #   authors               list; the entry equal to profile.author_name is bolded.
-#                         "TODO" is a placeholder for missing co-authors.
-#   status                published (default) | under-review  (under-review goes in the smaller list)
+#                         "et al." = the list is incomplete
+#   status                omit for published papers | preprint | under-review
+#                         (preprints and under-review work go in the smaller list)
 #   award                 optional, shown as a highlighted badge
 #   links: paper/code/poster   each button only appears when its URL is non-empty
 #   todo                  optional note, shown as a TODO marker while show_todos is true
 
+# ---------- 2026 ----------
 - title: "POLAR: A Per-User Association Test in Embedding Space"
-  authors: ["P. A. T. Bento", "TODO"]
+  authors: ["P. A. T. Bento", "A. Buzelin", "A. Chagas", "Y. Aquino", "V. Estanislau", "S. Malaquias", "P. R. Dutenhefner", "G. L. Pappa", "V. Almeida", "W. Meira Jr."]
   venue: ICWSM 2026
+  year: 2026
   award: Honorable Mention
   links:
-    paper: ""    # TODO
+    paper: "https://doi.org/10.1609/icwsm.v20i1.42636"
     code: "https://github.com/pedroaugtb/POLAR"
-    poster: ""
-  todo: paper link
 
 - title: "The Effects of Functional Emotions on LLM-Based Paper Review"
-  authors: ["P. A. T. Bento", "TODO"]
+  authors: ["P. A. T. Bento", "Y. Aquino", "A. Chagas", "A. Buzelin", "L. Dayrell", "G. L. Pappa", "V. Almeida", "W. Meira Jr."]
   venue: AIES 2026
+  year: 2026
   links:
-    paper: ""    # TODO
+    paper: "https://doi.org/10.1609/aies.v9i1.43149"
     code: "https://github.com/pedroaugtb/emotion-bias"
-    poster: ""
-  todo: paper link
 
 - title: "Evo-Reasoner: Evolutionary Optimization of Structured Reasoning in LLMs"
-  authors: ["TODO", "P. A. T. Bento", "TODO"]
+  authors: ["P. A. T. Bento", "A. Buzelin", "A. Chagas", "Y. Aquino", "W. Meira Jr.", "G. L. Pappa"]
   venue: EvoApplications 2026
+  year: 2026
   links:
-    paper: ""    # TODO
-    code: ""
-    poster: ""
-  todo: author order, paper link
+    paper: "https://doi.org/10.1007/978-3-032-23607-4_10"
 
-- title: "Functional emotions as a test of human-AI alignment"
+- title: "Epistemic Framing Tilt in LLMs: Auditing Religious Discourse Across Traditions"
+  authors: ["A. Buzelin", "Y. Aquino", "P. A. T. Bento", "A. Chagas", "L. Dayrell", "G. L. Pappa", "V. Almeida", "W. Meira Jr."]
+  venue: AIES 2026
+  year: 2026
+  links:
+    paper: "https://doi.org/10.1609/aies.v9i1.43164"
+
+- title: "ESTI: Evolutionary Signal and Time-Series Inspection for Auditing ECG Classifiers"
+  authors: ["Y. Aquino", "P. A. T. Bento", "A. Buzelin", "A. Chagas", "S. Malaquias", "V. Estanislau", "W. Meira Jr.", "G. L. Pappa"]
+  venue: PPSN 2026
+  year: 2026
+  links:
+    paper: "https://doi.org/10.1007/978-3-032-36226-1_24"
+
+- title: "From Classrooms to Feeds: Youth Activity on Bluesky Amid Brazil's School Smartphone Ban"
+  authors: ["Y. Aquino", "P. A. T. Bento", "A. Buzelin", "S. Malaquias", "V. Estanislau", "L. Dayrell", "A. Chagas", "G. Miserani", "G. L. Pappa", "V. Almeida", "W. Meira Jr."]
+  venue: ACM SAC 2026
+  year: 2026
+  links:
+    paper: "https://doi.org/10.1145/3748522.3780019"
+
+- title: "Framing and Bias in Shared Media: Cross-Platform Analysis of Polarized Political Communities"
+  authors: ["A. Buzelin", "Y. Aquino", "P. A. T. Bento", "S. Malaquias", "V. Estanislau", "A. Chagas", "L. Dayrell", "G. L. Pappa", "V. Almeida", "W. Meira Jr."]
+  venue: ACM SAC 2026
+  year: 2026
+  links:
+    paper: "https://doi.org/10.1145/3748522.3780016"
+
+- title: "Latent-Regime Bias Auditing for Volatility Forecasting"
+  authors: ["A. Chagas", "P. A. T. Bento", "Y. Aquino", "A. Buzelin", "W. Meira Jr.", "C. A. Valle"]
+  venue: IEEE CIFEr 2026
+  year: 2026
+  links:
+    paper: "https://doi.org/10.1109/cifer67845.2026.11692382"
+
+# ---------- 2025 ----------
+- title: "Analyzing Political Discourse on Discord During the 2024 US Presidential Election"
+  authors: ["A. Buzelin", "P. R. Dutenhefner", "M. S. Locatelli", "S. Malaquias", "et al."]
+  venue: WebSci 2025
+  year: 2025
+  links:
+    paper: ""   # TODO
+  todo: full author list, paper link
+
+- title: "Mapping Hate and Extremism: How Brazilian Reddit Communities Spread Toxic Discourse"
+  authors: ["P. A. T. Bento", "Y. Aquino", "A. Buzelin", "P. R. Dutenhefner", "A. Chagas", "V. Estanislau", "et al."]
+  venue: CySoc 2025
+  year: 2025
+  links:
+    paper: ""   # TODO
+  todo: full author list, paper link
+
+- title: "Emerging Digital Spaces: The Case of Bluesky's Rise During 2024 Brazilian Elections"
+  authors: ["A. Buzelin", "P. A. T. Bento", "Y. Aquino", "A. Chagas", "P. R. Dutenhefner", "S. Malaquias", "V. Estanislau", "C. Santana", "L. Dayrell", "L. Mesquita", "M. S. Locatelli", "G. L. Pappa", "W. Meira Jr.", "V. Almeida"]
+  venue: BraSNAM 2025
+  year: 2025
+  links:
+    paper: "https://doi.org/10.5753/brasnam.2025.9402"
+
+- title: "A CNN-based Local-Global Self-Attention via Averaged Window Embeddings for Hierarchical ECG Analysis"
+  authors: ["A. Buzelin", "P. R. Dutenhefner", "T. Rezende", "L. G. Porfirio", "P. A. T. Bento", "Y. Aquino", "J. Fernandes", "C. Santana", "G. Miana", "G. L. Pappa", "A. Ribeiro", "W. Meira Jr."]
+  venue: ECML PKDD 2025
+  year: 2025
+  links:
+    paper: "https://doi.org/10.1007/978-3-032-06066-2_17"
+
+- title: "AI and Climate Change Discourse: What Opinions Do Large Language Models Present?"
+  authors: ["M. S. Locatelli", "P. R. Dutenhefner", "A. Buzelin", "P. L. Alzamora", "Y. Aquino", "P. A. T. Bento", "S. Malaquias", "V. Estanislau", "C. Santana", "L. Dayrell", "M. A. Vasconcelos", "W. Meira Jr.", "V. Almeida"]
+  venue: ClimateNLP 2025
+  year: 2025
+  links:
+    paper: "https://doi.org/10.18653/v1/2025.climatenlp-1.8"
+
+- title: "Evolutionary Bias Identification with Embeddings"
+  authors: ["A. Buzelin", "Y. Aquino", "V. Estanislau", "P. A. T. Bento", "L. Dayrell", "S. Malaquias", "et al."]
+  venue: EvoApplications 2025
+  year: 2025
+  links:
+    paper: ""   # TODO
+  todo: full author list, paper link
+
+- title: "A Machine Learning-Guided Approach for a Multi-Epitope HIV Vaccine Design"
+  authors: ["P. A. T. Bento", "Y. Aquino", "A. Buzelin", "P. B. Rigueira", "A. Gambogi", "L. G. Porfírio", "I. Doria", "S. Anunciação", "G. Mendes", "R. Minardi", "A. A. Paim", "G. L. Pappa", "F. Da Fonseca", "W. Meira Jr."]
+  venue: REIC 2025
+  year: 2025
+  links:
+    paper: "https://doi.org/10.5753/reic.2025.6062"
+
+- title: "DEP: Dual-Path Embeddings for Protein Toxicity Classification"
+  authors: ["A. Gambogi", "A. Buzelin", "G. Miserani", "G. H. G. Evangelista", "P. A. T. Bento", "Y. Aquino", "S. Malaquias", "P. Bacelar", "P. R. Dutenhefner", "W. Meira Jr.", "G. L. Pappa"]
+  venue: BSB 2025
+  year: 2025
+  links:
+    paper: "https://doi.org/10.5753/bsb.2025.15178"
+
+# ---------- 2024 ----------
+- title: "A Change in Perspective: The Trade-Off Between Perspective API and Custom Models in Classifying Hate Speech in Portuguese"
+  # Author order from the publisher record (SBC/DOI); Google Scholar lists a different order.
+  authors: ["A. Buzelin", "Y. Aquino", "P. A. T. Bento", "S. Malaquias", "W. Meira Jr.", "G. L. Pappa"]
+  venue: STIL 2024
+  year: 2024
+  links:
+    paper: "https://doi.org/10.5753/stil.2024.245446"
+
+- title: "Impacto da Pandemia na Discussão sobre Saúde Mental: O Caso do Discord no Brasil"
+  authors: ["P. A. T. Bento", "A. Buzelin", "Y. Aquino", "I. Carvalho", "P. R. Dutenhefner", "L. Dayrell", "et al."]
+  venue: WebMedia 2024
+  year: 2024
+  links:
+    paper: ""   # TODO
+  todo: full author list, paper link
+
+# ---------- Preprints & under review (smaller list) ----------
+- title: "Learning Markovian Lifts for Rough Heston: Pricing Accuracy with Fewer States"
+  authors: ["A. Chagas", "A. Buzelin", "P. A. T. Bento", "Y. Aquino", "W. Meira Jr.", "C. A. Valle"]
+  venue: arXiv 2026
+  status: preprint
+  links:
+    paper: "https://arxiv.org/abs/2611.36709"
+
+- title: "Inference-Time Decision Calibration for Temporal Classification"
+  authors: ["A. Chagas", "A. Buzelin", "Y. Aquino", "P. A. T. Bento", "G. L. Pappa", "W. Meira Jr.", "C. A. Valle"]
+  venue: arXiv 2026
+  status: preprint
+  links:
+    paper: "https://arxiv.org/abs/2606.16034"
+
+- title: "Functional Emotions as a Test of Human-AI Alignment"
+  venue: Under review at FAccT 2027
   status: under-review
-  venue: FAccT 2027
   todo: authors

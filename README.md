@@ -16,20 +16,24 @@ Push to `main` and GitHub rebuilds the site in about a minute.
 
 ## Add a publication
 
-Add an entry to `_data/publications.yml`, in the position where it should appear:
+Add an entry to `_data/publications.yml`, in the position where it should appear (newest first,
+papers are grouped by `year`):
 
 ```yaml
 - title: "Paper Title"
   authors: ["A. Coauthor", "P. A. T. Bento", "B. Coauthor"]   # your name is bolded automatically
   venue: NeurIPS 2027
+  year: 2027
   award: Best Paper            # optional
   links:
-    paper: "https://arxiv.org/abs/..."
+    paper: "https://doi.org/..."
     code: "https://github.com/pedroaugtb/..."
     poster: ""                 # empty = no button
 ```
 
-For work under review, add `status: under-review`. It then goes in the smaller "Under review" list.
+For an arXiv preprint add `status: preprint`, and for work under review add `status: under-review`.
+Both go in the smaller "Preprints & under review" list, which doesn't need `year`.
+If the author list is incomplete, end it with `"et al."`.
 For a poster or paper PDF hosted on the site, put it in `assets/` and link it as `/assets/papers/file.pdf`.
 
 ## Add a news item

@@ -51,7 +51,7 @@ a {
 a:hover { color: var(--accent); text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 strong { font-weight: 600; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.2; margin: 0; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.2; margin: 0; }
 p { margin: 0; }
 
 .skip {
@@ -122,7 +122,13 @@ p { margin: 0; }
 .news li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; }
 .news-date { color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; padding-top: .1rem; }
 
-.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.75rem; }
+.pubs-note { margin: -.5rem 0 0; color: var(--muted); font-size: .9375rem; }
+.year {
+  margin: 2.25rem 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--border);
+  font-family: var(--sans); font-size: .8125rem; font-weight: 600; letter-spacing: .06em;
+  color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; }
 .pub-title { font-size: 1.1875rem; font-weight: 500; line-height: 1.35; }
 .pub-title a { text-decoration: none; }
 .pub-authors { margin-top: .3rem; color: var(--muted); font-size: .9375rem; }
@@ -148,7 +154,10 @@ p { margin: 0; }
   font-family: var(--sans); font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
   color: var(--muted);
 }
-.pubs-small { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; font-size: .9375rem; }
+.pubs-small { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; font-size: .9375rem; }
+.pubs-small a { text-decoration: none; }
+.small-authors { color: var(--muted); font-size: .8125rem; }
+.small-authors strong { color: var(--text); }
 .venue { color: var(--muted); }
 
 .posts { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }

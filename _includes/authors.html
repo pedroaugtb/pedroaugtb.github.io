@@ -1,0 +1,10 @@
+{%- assign authors = include.authors -%}
+{%- for a in authors -%}
+  {%- assign name = a | replace: " ", "&nbsp;" -%}
+  {%- if a == site.data.profile.author_name -%}<strong>{{ name }}</strong>
+  {%- else -%}{{ name }}{%- endif -%}
+  {%- unless forloop.last -%}
+    {%- assign nxt = authors[forloop.index] -%}
+    {%- if nxt == "et al." %} {% else %}, {% endif -%}
+  {%- endunless -%}
+{%- endfor -%}

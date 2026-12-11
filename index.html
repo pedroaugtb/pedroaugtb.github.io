@@ -4,8 +4,11 @@ layout: default
 {%- assign profile = site.data.profile -%}
 {%- assign photo = site.static_files | where: "path", profile.photo | first -%}
 {%- assign cv_file = site.static_files | where: "path", profile.cv | first -%}
-{%- assign pubs = site.data.publications | where_exp: "p", "p.status != 'under-review'" -%}
+{%- assign pubs = site.data.publications | where_exp: "p", "p.status == nil" -%}
+{%- assign pubs_by_year = pubs | group_by: "year" -%}
+{%- assign preprints = site.data.publications | where: "status", "preprint" -%}
 {%- assign under_review = site.data.publications | where: "status", "under-review" -%}
+{%- assign other_work = preprints | concat: under_review -%}
 
 <section class="hero" aria-labelledby="name">
   {%- if photo %}
@@ -57,16 +60,23 @@ layout: default
 
 <section class="block" id="publications" aria-labelledby="pubs-h">
   <h2 id="pubs-h">Publications</h2>
-  <ol class="pubs" reversed>
-    {%- for p in pubs %}
+  <p class="pubs-note">{{ pubs.size }} papers. Citations and full record on <a href="{{ site.data.profile.links | where: 'icon', 'scholar' | map: 'url' | first }}">Google Scholar</a>.</p>
+  {%- for group in pubs_by_year %}
+  <h3 class="year">{{ group.name }}</h3>
+  <ol class="pubs">
+    {%- for p in group.items %}
     {% include pub.html pub=p %}
     {%- endfor %}
   </ol>
-  {%- if under_review.size > 0 %}
-  <h3 class="subhead">Under review</h3>
+  {%- endfor %}
+  {%- if other_work.size > 0 %}
+  <h3 class="subhead">Preprints &amp; under review</h3>
   <ul class="pubs-small">
-    {%- for p in under_review %}
-    <li>{{ p.title }} <span class="venue">· {{ p.venue }}</span>{% if site.show_todos and p.todo %} <span class="todo">TODO {{ p.todo }}</span>{% endif %}</li>
+    {%- for p in other_work %}
+    <li>
+      {% if p.links.paper and p.links.paper != "" %}<a href="{{ p.links.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %} <span class="venue">· {{ p.venue }}</span>{% if site.show_todos and p.todo %} <span class="todo">TODO {{ p.todo }}</span>{% endif %}
+      {%- if p.authors %}<br><span class="small-authors">{% include authors.html authors=p.authors %}</span>{% endif %}
+    </li>
     {%- endfor %}
   </ul>
   {%- endif %}
